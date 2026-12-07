@@ -9,7 +9,7 @@ summary: There is a myth that Open Access (OA) books are inferior in quality of
   OA, 75% of the collection is open every year, and of course all of them are
   accessible to our large list of library supporters. 
 storyImage: assets/ebc-impact-story-header_december-2026.png
-date: 2026-03-17T08:10:17.597Z
+date: 2026-12-07T10:46:00.000-05:00
 ---
 Being a UMP EBC supporter means your institution gets access to dozens of award-winning frontlist books every year and a growing number of award-winning backlist books. When monographs exist only behind paywalls, there is less opportunity for discovery, global collaborations, and interdisciplinary exchange. By making our books open access, new opportunities emerge and create real impact for both scholars and lay readers alike. **You’ll see in the list below that far more OA titles won awards this year than restricted access titles.** 
 
