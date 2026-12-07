@@ -15,13 +15,7 @@ Being a UMP EBC supporter means your institution gets access to dozens of award-
 
 We are grateful for our community of library partners whose support allows us to unlock so much new scholarship year after year, and we are thrilled that the books in this collection have been recognized by leading academic associations and scholarly organizations, challenging the misconception that removing price barriers means compromising on quality.
 
-
-
-
 *The complete list of EBC titles that won or were finalists for awards in 2026:* 
-
-
-
 
 * *[The Death and Life of Chinese Civil Society](https://doi.org/10.3998/mpub.14408227)* by Mujun Zhou has been named a 2026 *Choice* Outstanding Academic Title. 
 
@@ -32,9 +26,13 @@ We are grateful for our community of library partners whose support allows us to
 * *[A Beautiful Fight: The Racial Politics of Capoeira in Backland Bahia](https://doi.org/10.3998/mpub.12771665)* by Esther Viola Kurtz won the Joann Kealiinohomoku Prize of the Dance, Movement, and Gesture Section from the Society for Ethnomusicology and received an honorable mention for the 2026 Dance Studies Association de la Torre Bueno First Book Award.
 
   * EBC Collection Year: 2025 / Access: Open Access		
+
+
 * *[Before Before: A Story of Discovery and Loss in Sierra Leone](https://doi.org/10.3998/mpub.14373970)* by Betsy Small won silver at the Nautilus Book Awards in the World Cultures’ Transformational Growth & Development category and was a Foreword INDIE Finalist for Political and Social Sciences. 
 
   * EBC Collection Year: 2025 / Access: Open Access	
+
+
 * *[The Politics of Beginning: The Origin of Private Authority in the Process of Translation](https://doi.org/10.3998/mpub.14540336)* by Alejandro Esguerra won the American Political Science Association Ideas, Knowledge and Politics Section’s Jeffrey Friedman Prize.
 
   * EBC Collection Year: 2025 / Access: Open Access		
