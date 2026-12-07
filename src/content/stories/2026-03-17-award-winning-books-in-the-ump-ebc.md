@@ -19,13 +19,12 @@ We are grateful for our community of library partners whose support allows us to
 
 * *[The Death and Life of Chinese Civil Society](https://doi.org/10.3998/mpub.14408227)* by Mujun Zhou has been named a 2026 *Choice* Outstanding Academic Title. 
 
-  * EBC Collection Year: 2026 / Access: Open Access		
+  * EBC Collection Year: 2026 / Access: Open Access	
 
-
+	
 
 * *[German Empires and Decolonial Fantasies, 1492-1942](https://doi.org/10.3998/mpub.12901912)* by Patricia Anne Simpson won the DAAD/German Studies Association History and Social Science Book Prize.
-
-  * EBC Collection Year: 2025 / Access: Open Access		
+* * EBC Collection Year: 2025 / Access: Open Access		
 
 
 
