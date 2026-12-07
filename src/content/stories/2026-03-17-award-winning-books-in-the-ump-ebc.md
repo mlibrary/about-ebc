@@ -55,17 +55,23 @@ We are grateful for our community of library partners whose support allows us to
 
 	
 
+
+
 * *[Readying the Revolution: African American Theater and Performance from Post World War II to the Black Arts Movement](https://doi.org/10.3998/mpub.12830358)* by Jonathan Shandell won the 2026 American Theatre and Drama Society John Frick Award.
 
   * EBC Collection Year: 2025 / Access: Open Access	
 
 	
 
+
+
 * *[Enveloping Worlds: Toward a Discourse of Immersive Performance](https://doi.org/10.3998/mpub.12781862)* edited by E.B. Hunter and Scott Magelssen won the 2026 Association for Theatre in Higher Education Edited Works Award. 
 
   * EBC Collection Year: 2025 / Access: Open Access	
 
 	
+
+
 
 * [*Queer Relajo: Feeling the Nightscapes of Mexicanidad* by David Tenorio and *A Beautiful Fight: The Racial Politics of Capoeira in Backland Bahia*](https://doi.org/10.3998/mpub.12700279) by Esther Viola Kurtz was shortlisted for the 2026 Dance Studies Association de la Torre Bueno First Book Award. 
 
@@ -88,6 +94,8 @@ We are grateful for our community of library partners whose support allows us to
 
 
 
+
+
 * *[Queer Throughlines: Spaces of Queer Activism in South Korea and the Korean Diaspora](https://doi.org/10.3998/mpub.14405362)* by Ju Hui Judy Han has been named a 2026 *Choice* Outstanding Academic Title. 
 
   * EBC Collection Year: 2025 / Access: Open Access		
@@ -100,6 +108,8 @@ We are grateful for our community of library partners whose support allows us to
   * EBC Collection Year: 2025 / Access: Open Access	
 
 	
+
+
 
 * *[Notes on Vermin](https://doi.org/10.3998/mpub.12756041)* by Caroline Hovanec has been named a 2026 *Choice* Outstanding Academic Title. 
 
@@ -129,6 +139,8 @@ We are grateful for our community of library partners whose support allows us to
 
 
 
+
+
 * *[The Courtesan’s Memory, Voice, and Late Ming Drama](https://doi.org/10.3998/mpub.14366479)* by Peng Xu received an honorable mention and was a shortlist finalist for the American Society for Theatre Research Barnard Hewitt Award.
 
   * EBC Collection Year: 2025 / Access: Restricted Access	
@@ -150,9 +162,13 @@ We are grateful for our community of library partners whose support allows us to
 
 
 
+
+
 * *[Garden of Egypt: Irrigation, Society, and the State of Premodern Fayyum](https://doi.org/10.3998/mpub.11736090)* by Brendan Haug won the inaugural American Society of Papyrologists Book Prize. 
 
   * EBC Collection Year: 2024 / Access: Open Access	
+
+
 
 
 
@@ -164,9 +180,13 @@ We are grateful for our community of library partners whose support allows us to
 
 
 
+
+
 * *[Owning My Masters (Mastered): The Rhetorics of Rhymes and Revolutions](https://doi.org/10.3998/mpub.12584348)* by A.D. Carson was a finalist for the 2026 ACLS Book Prize’s Multimodal Category. 
 
   * EBC Collection Year: 2024 / Access: Open Access	
+
+
 
 
 
@@ -185,11 +205,15 @@ We are grateful for our community of library partners whose support allows us to
 
 
 
+
+
 * *[Kinethic California: Dancing Funk and Disco Era Kinships](https://doi.org/10.3998/mpub.11950963)* by Naomi Macalalad Bragin was shortlisted for the 2026 DSA Oscar G. Brockett Award. 
 
   * EBC Collection Year: 2024 / Access: Open Access		
 
 	
+
+
 
 * *[Cripping Girlhood](https://doi.org/10.3998/mpub.12769443)* by Anastasia Todd received an honorable mention for the Society for Disability Studies First Book Award. 
 
