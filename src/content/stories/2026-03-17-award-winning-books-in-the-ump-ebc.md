@@ -20,9 +20,13 @@ We are grateful for our community of library partners whose support allows us to
 * *[The Death and Life of Chinese Civil Society](https://doi.org/10.3998/mpub.14408227)* by Mujun Zhou has been named a 2026 *Choice* Outstanding Academic Title. 
 
   * EBC Collection Year: 2026 / Access: Open Access		
+
+
 * *[German Empires and Decolonial Fantasies, 1492-1942](https://doi.org/10.3998/mpub.12901912)* by Patricia Anne Simpson won the DAAD/German Studies Association History and Social Science Book Prize.
 
   * EBC Collection Year: 2025 / Access: Open Access		
+
+
 * *[A Beautiful Fight: The Racial Politics of Capoeira in Backland Bahia](https://doi.org/10.3998/mpub.12771665)* by Esther Viola Kurtz won the Joann Kealiinohomoku Prize of the Dance, Movement, and Gesture Section from the Society for Ethnomusicology and received an honorable mention for the 2026 Dance Studies Association de la Torre Bueno First Book Award.
 
   * EBC Collection Year: 2025 / Access: Open Access		
@@ -31,8 +35,6 @@ We are grateful for our community of library partners whose support allows us to
 * *[Before Before: A Story of Discovery and Loss in Sierra Leone](https://doi.org/10.3998/mpub.14373970)* by Betsy Small won silver at the Nautilus Book Awards in the World Cultures’ Transformational Growth & Development category and was a Foreword INDIE Finalist for Political and Social Sciences. 
 
   * EBC Collection Year: 2025 / Access: Open Access	
-
-
 * *[The Politics of Beginning: The Origin of Private Authority in the Process of Translation](https://doi.org/10.3998/mpub.14540336)* by Alejandro Esguerra won the American Political Science Association Ideas, Knowledge and Politics Section’s Jeffrey Friedman Prize.
 
   * EBC Collection Year: 2025 / Access: Open Access		
